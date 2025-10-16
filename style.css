@@ -8,7 +8,9 @@
       height: 100%;
       font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
       background: #0f2f30;
-background: linear-gradient(90deg, rgba(15, 47, 48, 1) 0%, rgba(43, 16, 39, 1) 51%, rgba(6, 12, 71, 1) 100%);;
+      background: 
+
+        url('obrazky/ww2back.jpg');
       color: #f1f5f9;
       overflow-x: hidden;
     }
@@ -16,9 +18,17 @@ background: linear-gradient(90deg, rgba(15, 47, 48, 1) 0%, rgba(43, 16, 39, 1) 5
     /* Úvodní obrazovka */
     #intro-screen {
       position: fixed;
-      top: 0; left: 0;
-      width: 100vw; height: 100vh;
-      background: linear-gradient(135deg, #7c3aed, #4f46e5);
+      top: 0;
+      left: 0;
+      width: 100vw;
+      height: 100vh;
+      background: 
+
+        url('obrazky/WW2.jpg');
+      background-size: cover;
+      background-position: center;
+      background-repeat: no-repeat;
+      
       display: flex;
       flex-direction: column;
       justify-content: center;
@@ -30,6 +40,14 @@ background: linear-gradient(90deg, rgba(15, 47, 48, 1) 0%, rgba(43, 16, 39, 1) 5
       opacity: 1;
       user-select: none;
     }
+
+    .intro-text {
+      background-color: rgba(0, 0, 0, 0.5); /* černé pozadí, 50% průhlednost */
+      padding: 20px 30px;
+      border-radius: 10px;
+      backdrop-filter: blur(10px); 
+    }
+
     #intro-screen h1 {
       font-size: 4rem;
       margin: 0;
@@ -49,14 +67,14 @@ background: linear-gradient(90deg, rgba(15, 47, 48, 1) 0%, rgba(43, 16, 39, 1) 5
 
     /* Header */
     header {
-      background-color: #1e293b;
+      background-color: #3a3d42;
       padding: 2rem;
       text-align: center;
-      box-shadow: 0 4px 15px rgba(124, 58, 237, 0.7);
+      box-shadow: 0 10px 30px black;
       position: sticky;
       top: 0;
       z-index: 10;
-      color: #c7d2fe;
+      color: #b2b4bd;
     }
     header h1 {
       margin: 0;
@@ -64,14 +82,14 @@ background: linear-gradient(90deg, rgba(15, 47, 48, 1) 0%, rgba(43, 16, 39, 1) 5
       letter-spacing: 0.15em;
       font-weight: 700;
       text-transform: uppercase;
-      text-shadow: 0 0 8px #a78bfa;
+      text-shadow: 0 0 8px #545357;
     }
     header p {
       margin-top: 0.5rem;
       font-size: 1.3rem;
-      color: #a5b4fc;
+      color: #969797;
       font-style: italic;
-      text-shadow: 0 0 5px #a5b4fc;
+      text-shadow: 0 0 5px #8a8d97;
     }
 
     /* Main */
@@ -86,18 +104,18 @@ background: linear-gradient(90deg, rgba(15, 47, 48, 1) 0%, rgba(43, 16, 39, 1) 5
 
     /* Accordion */
     .accordion-item {
-      background: linear-gradient(145deg, #2c3a7c, #1f2563);
+      background: linear-gradient(145deg, #444652, #89898f);
       margin-bottom: 20px;
       border-radius: 15px;
       overflow: hidden;
-      box-shadow: 0 10px 20px rgba(124, 58, 237, 0.4);
+      box-shadow: 0 10px 20px rgba(106, 102, 112, 0.4);
       transition: background-color 0.4s ease;
       border: 2px solid transparent;
     }
     .accordion-item:hover {
-      background: linear-gradient(145deg, #4338ca, #3730a3);
-      border-color: #a78bfa;
-      box-shadow: 0 15px 30px rgba(167, 139, 250, 0.7);
+      background: linear-gradient(145deg, #414049, #1d1d24);
+      border-color: #38373d;
+      box-shadow: 0 15px 30px rgba(78, 78, 78, 0.7);
     }
 
     .accordion-header {
@@ -107,7 +125,7 @@ background: linear-gradient(90deg, rgba(15, 47, 48, 1) 0%, rgba(43, 16, 39, 1) 5
       position: relative;
       font-size: 1.7rem;
       font-weight: 700;
-      color: #e0e7ff;
+      color: #d2d1d4;
       display: flex;
       align-items: center;
       justify-content: space-between;
@@ -116,14 +134,14 @@ background: linear-gradient(90deg, rgba(15, 47, 48, 1) 0%, rgba(43, 16, 39, 1) 5
       border-bottom: 2px solid rgba(255, 255, 255, 0.1);
     }
     .accordion-header:hover {
-      color: #c4b5fd;
+      color: #afaaa7;
     }
     .accordion-header::after {
       content: '\25B6'; /* šipka doprava */
       font-size: 1.6rem;
       transition: transform 0.3s ease, color 0.3s ease;
-      color: #c4b5fd;
-      filter: drop-shadow(0 0 1px #a78bfa);
+      color: #b0adbb;
+      filter: drop-shadow(0 0 1px #a29faa);
     }
     .accordion-header.active::after {
       transform: rotate(90deg);
@@ -137,7 +155,7 @@ background: linear-gradient(90deg, rgba(15, 47, 48, 1) 0%, rgba(43, 16, 39, 1) 5
       transition: max-height 0.5s cubic-bezier(0.4, 0, 0.2, 1);
       background-color: #111827;
       padding: 0 2rem;
-      border-top: 2px solid #4338ca;
+      border-top: 2px solid #716f8a;
       border-radius: 0 0 15px 15px;
     }
     .accordion-content ul {
@@ -158,12 +176,12 @@ background: linear-gradient(90deg, rgba(15, 47, 48, 1) 0%, rgba(43, 16, 39, 1) 5
       background: #1e293b;
       padding: 0.7rem 1rem;
       border-radius: 12px;
-      box-shadow: 0 3px 8px rgba(124, 58, 237, 0.5);
+      box-shadow: 0 3px 8px rgba(129, 125, 136, 0.5);
       transition: background-color 0.3s ease;
     }
     .accordion-content li:hover {
-      background: #4338ca;
-      box-shadow: 0 5px 15px rgba(167, 139, 250, 0.8);
+      background: #63626b;
+      box-shadow: 0 5px 15px rgba(188, 185, 197, 0.8);
     }
     .accordion-content li img {
       width: 70px;
